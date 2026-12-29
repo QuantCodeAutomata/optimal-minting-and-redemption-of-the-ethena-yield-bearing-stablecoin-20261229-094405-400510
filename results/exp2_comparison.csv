@@ -1,0 +1,9 @@
+metric,computed,paper,relative_difference,within_paper_rounding,verdict
+fraction of replications with positive P&L,1,1,0,True,reproduced
+mean of X_T/(S N_T),0.0457064891979,0.046,0.00638066961052,True,reproduced
+std of X_T/(S N_T),0.0079914061885,0.008,0.00107422643715,True,reproduced
+crowded level m - beta N_0,0.0055,0.0055,0,True,reproduced
+time average of m - beta N_t (Figure 1 path),0.00512693884398,0.0055,0.0678293010942,False,reproduced
+time average of D_t (mean over replications),0.00678794841815,0.0055,0.234172439663,False,partially reproduced
+time average of D_t^0 (mean over replications),0.00724511611219,0.0055,0.31729383858,False,partially reproduced
+mu * gamma_D,0.0185902670019,0.019,0.0215648946375,True,reproduced

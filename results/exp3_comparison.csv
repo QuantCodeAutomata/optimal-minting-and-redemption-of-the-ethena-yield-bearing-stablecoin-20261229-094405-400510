@@ -1,0 +1,17 @@
+metric,computed,paper,relative_difference,within_paper_rounding,verdict
+N*,40200,40200,1.80993970502e-16,True,reproduced
+D*,-2,-2,0,True,reproduced
+eigenvalue 1 of A,-14.1313310947,-14.13,9.42034490251e-05,True,reproduced
+eigenvalue 2 of A,-1.99849664844,-2,0.000751675779199,True,reproduced
+eigenvalue 3 of A,-2.49873680426e-05,-2.5e-05,0.000505278295993,True,reproduced
+sigma_N,706.92784913,706.93,3.04254996987e-06,True,reproduced
+sigma_D,0.036731897443,0.0367,0.000869140135482,True,reproduced
+sigma_Z,707.278265746,707.28,2.45200435945e-06,True,reproduced
+corr_ND,-0.962245901786,-0.962,0.00025561516228,True,reproduced
+corr_DZ,-0.962290798211,-0.962,0.000302285042358,True,reproduced
+corr_NZ,0.999999099584,0.9999991,4.15838182886e-10,True,reproduced
+sigma_E,1.01153255212,1.01,0.00151737833637,True,reproduced
+corr_ED,0.364734894042,0.36,0.0131524834488,True,reproduced
+beta * sigma_N,0.0353463924565,0.035,0.00989692732879,True,reproduced
+sigma_N / sigma_E,698.868116156,700,0.00161697692034,True,reproduced
+slow time scale 1/|eigenvalue 3|,40020.2213492,40000,0.000505533731215,True,reproduced
